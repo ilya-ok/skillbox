@@ -1,0 +1,4 @@
+currency_rates.db
+__pycache__/
+.pytest_cache/
+.venv/
